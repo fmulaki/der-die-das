@@ -1,0 +1,5002 @@
+[
+{
+"w": "Tisch",
+"a": "der",
+"t": "table"
+},
+{
+"w": "Hund",
+"a": "der",
+"t": "dog"
+},
+{
+"w": "Stuhl",
+"a": "der",
+"t": "chair"
+},
+{
+"w": "Apfel",
+"a": "der",
+"t": "apple"
+},
+{
+"w": "Baum",
+"a": "der",
+"t": "tree"
+},
+{
+"w": "Mann",
+"a": "der",
+"t": "man"
+},
+{
+"w": "Tag",
+"a": "der",
+"t": "day"
+},
+{
+"w": "Zug",
+"a": "der",
+"t": "train"
+},
+{
+"w": "Schlüssel",
+"a": "der",
+"t": "key"
+},
+{
+"w": "Löffel",
+"a": "der",
+"t": "spoon"
+},
+{
+"w": "Kaffee",
+"a": "der",
+"t": "coffee"
+},
+{
+"w": "Garten",
+"a": "der",
+"t": "garden"
+},
+{
+"w": "Vater",
+"a": "der",
+"t": "father"
+},
+{
+"w": "Bruder",
+"a": "der",
+"t": "brother"
+},
+{
+"w": "Himmel",
+"a": "der",
+"t": "sky"
+},
+{
+"w": "Mond",
+"a": "der",
+"t": "moon"
+},
+{
+"w": "Berg",
+"a": "der",
+"t": "mountain"
+},
+{
+"w": "Käse",
+"a": "der",
+"t": "cheese"
+},
+{
+"w": "Computer",
+"a": "der",
+"t": "computer"
+},
+{
+"w": "Regen",
+"a": "der",
+"t": "rain"
+},
+{
+"w": "Schuh",
+"a": "der",
+"t": "shoe"
+},
+{
+"w": "Teller",
+"a": "der",
+"t": "plate"
+},
+{
+"w": "Fisch",
+"a": "der",
+"t": "fish"
+},
+{
+"w": "Bleistift",
+"a": "der",
+"t": "pencil"
+},
+{
+"w": "Freund",
+"a": "der",
+"t": "friend (male)"
+},
+{
+"w": "Wein",
+"a": "der",
+"t": "wine"
+},
+{
+"w": "Kühlschrank",
+"a": "der",
+"t": "fridge"
+},
+{
+"w": "Bus",
+"a": "der",
+"t": "bus"
+},
+{
+"w": "Lehrer",
+"a": "der",
+"t": "teacher (male)"
+},
+{
+"w": "Monat",
+"a": "der",
+"t": "month"
+},
+{
+"w": "Arzt",
+"a": "der",
+"t": "doctor"
+},
+{
+"w": "Bahnhof",
+"a": "der",
+"t": "train station"
+},
+{
+"w": "Balkon",
+"a": "der",
+"t": "balcony"
+},
+{
+"w": "Ball",
+"a": "der",
+"t": "ball"
+},
+{
+"w": "Beruf",
+"a": "der",
+"t": "profession"
+},
+{
+"w": "Brief",
+"a": "der",
+"t": "letter (mail)"
+},
+{
+"w": "Fuß",
+"a": "der",
+"t": "foot"
+},
+{
+"w": "Finger",
+"a": "der",
+"t": "finger"
+},
+{
+"w": "Flughafen",
+"a": "der",
+"t": "airport"
+},
+{
+"w": "Fluss",
+"a": "der",
+"t": "river"
+},
+{
+"w": "Frühling",
+"a": "der",
+"t": "spring"
+},
+{
+"w": "Sommer",
+"a": "der",
+"t": "summer"
+},
+{
+"w": "Herbst",
+"a": "der",
+"t": "autumn"
+},
+{
+"w": "Winter",
+"a": "der",
+"t": "winter"
+},
+{
+"w": "Geburtstag",
+"a": "der",
+"t": "birthday"
+},
+{
+"w": "Hals",
+"a": "der",
+"t": "neck"
+},
+{
+"w": "Hut",
+"a": "der",
+"t": "hat"
+},
+{
+"w": "Kopf",
+"a": "der",
+"t": "head"
+},
+{
+"w": "Körper",
+"a": "der",
+"t": "body"
+},
+{
+"w": "Kuchen",
+"a": "der",
+"t": "cake"
+},
+{
+"w": "Kunde",
+"a": "der",
+"t": "customer"
+},
+{
+"w": "Laden",
+"a": "der",
+"t": "shop"
+},
+{
+"w": "Löwe",
+"a": "der",
+"t": "lion"
+},
+{
+"w": "Markt",
+"a": "der",
+"t": "market"
+},
+{
+"w": "Mantel",
+"a": "der",
+"t": "coat"
+},
+{
+"w": "Mund",
+"a": "der",
+"t": "mouth"
+},
+{
+"w": "Name",
+"a": "der",
+"t": "name"
+},
+{
+"w": "Onkel",
+"a": "der",
+"t": "uncle"
+},
+{
+"w": "Park",
+"a": "der",
+"t": "park"
+},
+{
+"w": "Pass",
+"a": "der",
+"t": "passport"
+},
+{
+"w": "Platz",
+"a": "der",
+"t": "square (place)"
+},
+{
+"w": "Preis",
+"a": "der",
+"t": "price"
+},
+{
+"w": "Pullover",
+"a": "der",
+"t": "sweater"
+},
+{
+"w": "Rock",
+"a": "der",
+"t": "skirt"
+},
+{
+"w": "Rücken",
+"a": "der",
+"t": "back"
+},
+{
+"w": "Saft",
+"a": "der",
+"t": "juice"
+},
+{
+"w": "Salat",
+"a": "der",
+"t": "salad"
+},
+{
+"w": "Schnee",
+"a": "der",
+"t": "snow"
+},
+{
+"w": "Sessel",
+"a": "der",
+"t": "armchair"
+},
+{
+"w": "Sohn",
+"a": "der",
+"t": "son"
+},
+{
+"w": "Spiegel",
+"a": "der",
+"t": "mirror"
+},
+{
+"w": "Stern",
+"a": "der",
+"t": "star"
+},
+{
+"w": "Strand",
+"a": "der",
+"t": "beach"
+},
+{
+"w": "Supermarkt",
+"a": "der",
+"t": "supermarket"
+},
+{
+"w": "Teppich",
+"a": "der",
+"t": "carpet"
+},
+{
+"w": "Tee",
+"a": "der",
+"t": "tea"
+},
+{
+"w": "Termin",
+"a": "der",
+"t": "appointment"
+},
+{
+"w": "Topf",
+"a": "der",
+"t": "pot"
+},
+{
+"w": "Turm",
+"a": "der",
+"t": "tower"
+},
+{
+"w": "Urlaub",
+"a": "der",
+"t": "vacation"
+},
+{
+"w": "Vogel",
+"a": "der",
+"t": "bird"
+},
+{
+"w": "Wald",
+"a": "der",
+"t": "forest"
+},
+{
+"w": "Wind",
+"a": "der",
+"t": "wind"
+},
+{
+"w": "Zahn",
+"a": "der",
+"t": "tooth"
+},
+{
+"w": "Zucker",
+"a": "der",
+"t": "sugar"
+},
+{
+"w": "Schrank",
+"a": "der",
+"t": "cupboard"
+},
+{
+"w": "Pfeffer",
+"a": "der",
+"t": "pepper"
+},
+{
+"w": "Reis",
+"a": "der",
+"t": "rice"
+},
+{
+"w": "Kellner",
+"a": "der",
+"t": "waiter"
+},
+{
+"w": "Koch",
+"a": "der",
+"t": "cook"
+},
+{
+"w": "Nachbar",
+"a": "der",
+"t": "neighbor"
+},
+{
+"w": "Arm",
+"a": "der",
+"t": "arm"
+},
+{
+"w": "Abend",
+"a": "der",
+"t": "evening"
+},
+{
+"w": "Fernseher",
+"a": "der",
+"t": "TV set"
+},
+{
+"w": "Hafen",
+"a": "der",
+"t": "harbor"
+},
+{
+"w": "See",
+"a": "der",
+"t": "lake"
+},
+{
+"w": "Schal",
+"a": "der",
+"t": "scarf"
+},
+{
+"w": "Hunger",
+"a": "der",
+"t": "hunger"
+},
+{
+"w": "Durst",
+"a": "der",
+"t": "thirst"
+},
+{
+"w": "Schlaf",
+"a": "der",
+"t": "sleep"
+},
+{
+"w": "Gast",
+"a": "der",
+"t": "guest"
+},
+{
+"w": "Sport",
+"a": "der",
+"t": "sport"
+},
+{
+"w": "Film",
+"a": "der",
+"t": "film"
+},
+{
+"w": "Kalender",
+"a": "der",
+"t": "calendar"
+},
+{
+"w": "Kugelschreiber",
+"a": "der",
+"t": "pen"
+},
+{
+"w": "Lampe",
+"a": "die",
+"t": "lamp"
+},
+{
+"w": "Katze",
+"a": "die",
+"t": "cat"
+},
+{
+"w": "Frau",
+"a": "die",
+"t": "woman"
+},
+{
+"w": "Tür",
+"a": "die",
+"t": "door"
+},
+{
+"w": "Blume",
+"a": "die",
+"t": "flower"
+},
+{
+"w": "Stadt",
+"a": "die",
+"t": "city"
+},
+{
+"w": "Schule",
+"a": "die",
+"t": "school"
+},
+{
+"w": "Mutter",
+"a": "die",
+"t": "mother"
+},
+{
+"w": "Schwester",
+"a": "die",
+"t": "sister"
+},
+{
+"w": "Sonne",
+"a": "die",
+"t": "sun"
+},
+{
+"w": "Milch",
+"a": "die",
+"t": "milk"
+},
+{
+"w": "Uhr",
+"a": "die",
+"t": "clock"
+},
+{
+"w": "Tasche",
+"a": "die",
+"t": "bag"
+},
+{
+"w": "Straße",
+"a": "die",
+"t": "street"
+},
+{
+"w": "Zeit",
+"a": "die",
+"t": "time"
+},
+{
+"w": "Küche",
+"a": "die",
+"t": "kitchen"
+},
+{
+"w": "Banane",
+"a": "die",
+"t": "banana"
+},
+{
+"w": "Hand",
+"a": "die",
+"t": "hand"
+},
+{
+"w": "Nacht",
+"a": "die",
+"t": "night"
+},
+{
+"w": "Brille",
+"a": "die",
+"t": "glasses"
+},
+{
+"w": "Gabel",
+"a": "die",
+"t": "fork"
+},
+{
+"w": "Wohnung",
+"a": "die",
+"t": "apartment"
+},
+{
+"w": "Zeitung",
+"a": "die",
+"t": "newspaper"
+},
+{
+"w": "Familie",
+"a": "die",
+"t": "family"
+},
+{
+"w": "Musik",
+"a": "die",
+"t": "music"
+},
+{
+"w": "Woche",
+"a": "die",
+"t": "week"
+},
+{
+"w": "Arbeit",
+"a": "die",
+"t": "work"
+},
+{
+"w": "Sprache",
+"a": "die",
+"t": "language"
+},
+{
+"w": "Tomate",
+"a": "die",
+"t": "tomato"
+},
+{
+"w": "Farbe",
+"a": "die",
+"t": "color"
+},
+{
+"w": "Apotheke",
+"a": "die",
+"t": "pharmacy"
+},
+{
+"w": "Bank",
+"a": "die",
+"t": "bank"
+},
+{
+"w": "Bluse",
+"a": "die",
+"t": "blouse"
+},
+{
+"w": "Brücke",
+"a": "die",
+"t": "bridge"
+},
+{
+"w": "Butter",
+"a": "die",
+"t": "butter"
+},
+{
+"w": "Dusche",
+"a": "die",
+"t": "shower"
+},
+{
+"w": "Ecke",
+"a": "die",
+"t": "corner"
+},
+{
+"w": "Erde",
+"a": "die",
+"t": "earth"
+},
+{
+"w": "Fahrkarte",
+"a": "die",
+"t": "ticket"
+},
+{
+"w": "Flasche",
+"a": "die",
+"t": "bottle"
+},
+{
+"w": "Frage",
+"a": "die",
+"t": "question"
+},
+{
+"w": "Antwort",
+"a": "die",
+"t": "answer"
+},
+{
+"w": "Freundin",
+"a": "die",
+"t": "friend (female)"
+},
+{
+"w": "Gurke",
+"a": "die",
+"t": "cucumber"
+},
+{
+"w": "Hose",
+"a": "die",
+"t": "trousers"
+},
+{
+"w": "Insel",
+"a": "die",
+"t": "island"
+},
+{
+"w": "Jacke",
+"a": "die",
+"t": "jacket"
+},
+{
+"w": "Kartoffel",
+"a": "die",
+"t": "potato"
+},
+{
+"w": "Kirche",
+"a": "die",
+"t": "church"
+},
+{
+"w": "Lehrerin",
+"a": "die",
+"t": "teacher (female)"
+},
+{
+"w": "Liebe",
+"a": "die",
+"t": "love"
+},
+{
+"w": "Luft",
+"a": "die",
+"t": "air"
+},
+{
+"w": "Maus",
+"a": "die",
+"t": "mouse"
+},
+{
+"w": "Minute",
+"a": "die",
+"t": "minute"
+},
+{
+"w": "Nase",
+"a": "die",
+"t": "nose"
+},
+{
+"w": "Nummer",
+"a": "die",
+"t": "number"
+},
+{
+"w": "Orange",
+"a": "die",
+"t": "orange"
+},
+{
+"w": "Party",
+"a": "die",
+"t": "party"
+},
+{
+"w": "Pause",
+"a": "die",
+"t": "break"
+},
+{
+"w": "Pizza",
+"a": "die",
+"t": "pizza"
+},
+{
+"w": "Polizei",
+"a": "die",
+"t": "police"
+},
+{
+"w": "Post",
+"a": "die",
+"t": "post office"
+},
+{
+"w": "Prüfung",
+"a": "die",
+"t": "exam"
+},
+{
+"w": "Reise",
+"a": "die",
+"t": "trip"
+},
+{
+"w": "Rechnung",
+"a": "die",
+"t": "bill"
+},
+{
+"w": "Seife",
+"a": "die",
+"t": "soap"
+},
+{
+"w": "Seite",
+"a": "die",
+"t": "page"
+},
+{
+"w": "Sekunde",
+"a": "die",
+"t": "second"
+},
+{
+"w": "Socke",
+"a": "die",
+"t": "sock"
+},
+{
+"w": "Stunde",
+"a": "die",
+"t": "hour"
+},
+{
+"w": "Suppe",
+"a": "die",
+"t": "soup"
+},
+{
+"w": "Tante",
+"a": "die",
+"t": "aunt"
+},
+{
+"w": "Tasse",
+"a": "die",
+"t": "cup"
+},
+{
+"w": "Tochter",
+"a": "die",
+"t": "daughter"
+},
+{
+"w": "Toilette",
+"a": "die",
+"t": "toilet"
+},
+{
+"w": "Torte",
+"a": "die",
+"t": "layer cake"
+},
+{
+"w": "Treppe",
+"a": "die",
+"t": "stairs"
+},
+{
+"w": "Universität",
+"a": "die",
+"t": "university"
+},
+{
+"w": "Wand",
+"a": "die",
+"t": "wall"
+},
+{
+"w": "Wurst",
+"a": "die",
+"t": "sausage"
+},
+{
+"w": "Zitrone",
+"a": "die",
+"t": "lemon"
+},
+{
+"w": "Zwiebel",
+"a": "die",
+"t": "onion"
+},
+{
+"w": "Kamera",
+"a": "die",
+"t": "camera"
+},
+{
+"w": "Ampel",
+"a": "die",
+"t": "traffic light"
+},
+{
+"w": "Adresse",
+"a": "die",
+"t": "address"
+},
+{
+"w": "Birne",
+"a": "die",
+"t": "pear"
+},
+{
+"w": "Erdbeere",
+"a": "die",
+"t": "strawberry"
+},
+{
+"w": "Kasse",
+"a": "die",
+"t": "checkout"
+},
+{
+"w": "Klasse",
+"a": "die",
+"t": "class"
+},
+{
+"w": "Kirsche",
+"a": "die",
+"t": "cherry"
+},
+{
+"w": "Mannschaft",
+"a": "die",
+"t": "team"
+},
+{
+"w": "Natur",
+"a": "die",
+"t": "nature"
+},
+{
+"w": "Pflanze",
+"a": "die",
+"t": "plant"
+},
+{
+"w": "Schokolade",
+"a": "die",
+"t": "chocolate"
+},
+{
+"w": "Stimme",
+"a": "die",
+"t": "voice"
+},
+{
+"w": "Wolke",
+"a": "die",
+"t": "cloud"
+},
+{
+"w": "Welt",
+"a": "die",
+"t": "world"
+},
+{
+"w": "Wahrheit",
+"a": "die",
+"t": "truth"
+},
+{
+"w": "Gesundheit",
+"a": "die",
+"t": "health"
+},
+{
+"w": "Heimat",
+"a": "die",
+"t": "homeland"
+},
+{
+"w": "Hochzeit",
+"a": "die",
+"t": "wedding"
+},
+{
+"w": "Idee",
+"a": "die",
+"t": "idea"
+},
+{
+"w": "Kultur",
+"a": "die",
+"t": "culture"
+},
+{
+"w": "Geschichte",
+"a": "die",
+"t": "history / story"
+},
+{
+"w": "Auto",
+"a": "das",
+"t": "car"
+},
+{
+"w": "Haus",
+"a": "das",
+"t": "house"
+},
+{
+"w": "Buch",
+"a": "das",
+"t": "book"
+},
+{
+"w": "Kind",
+"a": "das",
+"t": "child"
+},
+{
+"w": "Wasser",
+"a": "das",
+"t": "water"
+},
+{
+"w": "Brot",
+"a": "das",
+"t": "bread"
+},
+{
+"w": "Fenster",
+"a": "das",
+"t": "window"
+},
+{
+"w": "Bett",
+"a": "das",
+"t": "bed"
+},
+{
+"w": "Handy",
+"a": "das",
+"t": "mobile phone"
+},
+{
+"w": "Messer",
+"a": "das",
+"t": "knife"
+},
+{
+"w": "Glas",
+"a": "das",
+"t": "glass"
+},
+{
+"w": "Zimmer",
+"a": "das",
+"t": "room"
+},
+{
+"w": "Mädchen",
+"a": "das",
+"t": "girl"
+},
+{
+"w": "Fahrrad",
+"a": "das",
+"t": "bicycle"
+},
+{
+"w": "Ei",
+"a": "das",
+"t": "egg"
+},
+{
+"w": "Geld",
+"a": "das",
+"t": "money"
+},
+{
+"w": "Land",
+"a": "das",
+"t": "country"
+},
+{
+"w": "Meer",
+"a": "das",
+"t": "sea"
+},
+{
+"w": "Bild",
+"a": "das",
+"t": "picture"
+},
+{
+"w": "Spiel",
+"a": "das",
+"t": "game"
+},
+{
+"w": "Jahr",
+"a": "das",
+"t": "year"
+},
+{
+"w": "Essen",
+"a": "das",
+"t": "food"
+},
+{
+"w": "Herz",
+"a": "das",
+"t": "heart"
+},
+{
+"w": "Flugzeug",
+"a": "das",
+"t": "airplane"
+},
+{
+"w": "Hemd",
+"a": "das",
+"t": "shirt"
+},
+{
+"w": "Wetter",
+"a": "das",
+"t": "weather"
+},
+{
+"w": "Hotel",
+"a": "das",
+"t": "hotel"
+},
+{
+"w": "Kino",
+"a": "das",
+"t": "cinema"
+},
+{
+"w": "Problem",
+"a": "das",
+"t": "problem"
+},
+{
+"w": "Frühstück",
+"a": "das",
+"t": "breakfast"
+},
+{
+"w": "Krankenhaus",
+"a": "das",
+"t": "hospital"
+},
+{
+"w": "Restaurant",
+"a": "das",
+"t": "restaurant"
+},
+{
+"w": "Bad",
+"a": "das",
+"t": "bathroom"
+},
+{
+"w": "Büro",
+"a": "das",
+"t": "office"
+},
+{
+"w": "Dach",
+"a": "das",
+"t": "roof"
+},
+{
+"w": "Dorf",
+"a": "das",
+"t": "village"
+},
+{
+"w": "Fleisch",
+"a": "das",
+"t": "meat"
+},
+{
+"w": "Gemüse",
+"a": "das",
+"t": "vegetables"
+},
+{
+"w": "Obst",
+"a": "das",
+"t": "fruit"
+},
+{
+"w": "Geschenk",
+"a": "das",
+"t": "gift"
+},
+{
+"w": "Gesicht",
+"a": "das",
+"t": "face"
+},
+{
+"w": "Getränk",
+"a": "das",
+"t": "drink"
+},
+{
+"w": "Haar",
+"a": "das",
+"t": "hair"
+},
+{
+"w": "Huhn",
+"a": "das",
+"t": "chicken"
+},
+{
+"w": "Heft",
+"a": "das",
+"t": "notebook"
+},
+{
+"w": "Kissen",
+"a": "das",
+"t": "pillow"
+},
+{
+"w": "Kleid",
+"a": "das",
+"t": "dress"
+},
+{
+"w": "Lied",
+"a": "das",
+"t": "song"
+},
+{
+"w": "Licht",
+"a": "das",
+"t": "light"
+},
+{
+"w": "Mittagessen",
+"a": "das",
+"t": "lunch"
+},
+{
+"w": "Abendessen",
+"a": "das",
+"t": "dinner"
+},
+{
+"w": "Museum",
+"a": "das",
+"t": "museum"
+},
+{
+"w": "Ohr",
+"a": "das",
+"t": "ear"
+},
+{
+"w": "Auge",
+"a": "das",
+"t": "eye"
+},
+{
+"w": "Bein",
+"a": "das",
+"t": "leg"
+},
+{
+"w": "Papier",
+"a": "das",
+"t": "paper"
+},
+{
+"w": "Paket",
+"a": "das",
+"t": "package"
+},
+{
+"w": "Pferd",
+"a": "das",
+"t": "horse"
+},
+{
+"w": "Radio",
+"a": "das",
+"t": "radio"
+},
+{
+"w": "Rathaus",
+"a": "das",
+"t": "town hall"
+},
+{
+"w": "Regal",
+"a": "das",
+"t": "shelf"
+},
+{
+"w": "Salz",
+"a": "das",
+"t": "salt"
+},
+{
+"w": "Schiff",
+"a": "das",
+"t": "ship"
+},
+{
+"w": "Schwein",
+"a": "das",
+"t": "pig"
+},
+{
+"w": "Sofa",
+"a": "das",
+"t": "sofa"
+},
+{
+"w": "Stück",
+"a": "das",
+"t": "piece"
+},
+{
+"w": "Taxi",
+"a": "das",
+"t": "taxi"
+},
+{
+"w": "Telefon",
+"a": "das",
+"t": "telephone"
+},
+{
+"w": "Theater",
+"a": "das",
+"t": "theater"
+},
+{
+"w": "Tier",
+"a": "das",
+"t": "animal"
+},
+{
+"w": "Tor",
+"a": "das",
+"t": "gate"
+},
+{
+"w": "Wort",
+"a": "das",
+"t": "word"
+},
+{
+"w": "Zelt",
+"a": "das",
+"t": "tent"
+},
+{
+"w": "Zentrum",
+"a": "das",
+"t": "center"
+},
+{
+"w": "Ende",
+"a": "das",
+"t": "end"
+},
+{
+"w": "Foto",
+"a": "das",
+"t": "photo"
+},
+{
+"w": "Gold",
+"a": "das",
+"t": "gold"
+},
+{
+"w": "Hobby",
+"a": "das",
+"t": "hobby"
+},
+{
+"w": "Internet",
+"a": "das",
+"t": "internet"
+},
+{
+"w": "Klavier",
+"a": "das",
+"t": "piano"
+},
+{
+"w": "Konzert",
+"a": "das",
+"t": "concert"
+},
+{
+"w": "Leben",
+"a": "das",
+"t": "life"
+},
+{
+"w": "Schaf",
+"a": "das",
+"t": "sheep"
+},
+{
+"w": "Schloss",
+"a": "das",
+"t": "castle"
+},
+{
+"w": "Schwimmbad",
+"a": "das",
+"t": "swimming pool"
+},
+{
+"w": "Studium",
+"a": "das",
+"t": "studies"
+},
+{
+"w": "Wochenende",
+"a": "das",
+"t": "weekend"
+},
+{
+"w": "Wörterbuch",
+"a": "das",
+"t": "dictionary"
+},
+{
+"w": "Ergebnis",
+"a": "das",
+"t": "result"
+},
+{
+"w": "Gespräch",
+"a": "das",
+"t": "conversation"
+},
+{
+"w": "Baby",
+"a": "das",
+"t": "baby"
+},
+{
+"w": "Eis",
+"a": "das",
+"t": "ice cream"
+},
+{
+"w": "Glück",
+"a": "das",
+"t": "luck"
+},
+{
+"w": "Gefühl",
+"a": "das",
+"t": "feeling"
+},
+{
+"w": "Datum",
+"a": "das",
+"t": "date"
+},
+{
+"w": "Formular",
+"a": "das",
+"t": "form"
+},
+{
+"w": "Gepäck",
+"a": "das",
+"t": "luggage"
+},
+{
+"w": "Anfang",
+"a": "der",
+"t": "beginning"
+},
+{
+"w": "Anruf",
+"a": "der",
+"t": "phone call"
+},
+{
+"w": "Anzug",
+"a": "der",
+"t": "suit"
+},
+{
+"w": "Aufzug",
+"a": "der",
+"t": "elevator"
+},
+{
+"w": "Ausflug",
+"a": "der",
+"t": "excursion"
+},
+{
+"w": "Ausgang",
+"a": "der",
+"t": "exit"
+},
+{
+"w": "Ausweis",
+"a": "der",
+"t": "ID card"
+},
+{
+"w": "Bäcker",
+"a": "der",
+"t": "baker"
+},
+{
+"w": "Bahnsteig",
+"a": "der",
+"t": "platform"
+},
+{
+"w": "Bart",
+"a": "der",
+"t": "beard"
+},
+{
+"w": "Bauer",
+"a": "der",
+"t": "farmer"
+},
+{
+"w": "Becher",
+"a": "der",
+"t": "mug"
+},
+{
+"w": "Beginn",
+"a": "der",
+"t": "start"
+},
+{
+"w": "Besuch",
+"a": "der",
+"t": "visit"
+},
+{
+"w": "Besucher",
+"a": "der",
+"t": "visitor"
+},
+{
+"w": "Bildschirm",
+"a": "der",
+"t": "screen"
+},
+{
+"w": "Blitz",
+"a": "der",
+"t": "lightning"
+},
+{
+"w": "Boden",
+"a": "der",
+"t": "floor"
+},
+{
+"w": "Chef",
+"a": "der",
+"t": "boss"
+},
+{
+"w": "Daumen",
+"a": "der",
+"t": "thumb"
+},
+{
+"w": "Donner",
+"a": "der",
+"t": "thunder"
+},
+{
+"w": "Drucker",
+"a": "der",
+"t": "printer"
+},
+{
+"w": "Eingang",
+"a": "der",
+"t": "entrance"
+},
+{
+"w": "Eintritt",
+"a": "der",
+"t": "admission"
+},
+{
+"w": "Enkel",
+"a": "der",
+"t": "grandson"
+},
+{
+"w": "Erfolg",
+"a": "der",
+"t": "success"
+},
+{
+"w": "Esel",
+"a": "der",
+"t": "donkey"
+},
+{
+"w": "Fahrer",
+"a": "der",
+"t": "driver"
+},
+{
+"w": "Fahrplan",
+"a": "der",
+"t": "timetable"
+},
+{
+"w": "Fehler",
+"a": "der",
+"t": "mistake"
+},
+{
+"w": "Feiertag",
+"a": "der",
+"t": "public holiday"
+},
+{
+"w": "Flug",
+"a": "der",
+"t": "flight"
+},
+{
+"w": "Flur",
+"a": "der",
+"t": "hallway"
+},
+{
+"w": "Föhn",
+"a": "der",
+"t": "hair dryer"
+},
+{
+"w": "Frieden",
+"a": "der",
+"t": "peace"
+},
+{
+"w": "Friseur",
+"a": "der",
+"t": "hairdresser"
+},
+{
+"w": "Frosch",
+"a": "der",
+"t": "frog"
+},
+{
+"w": "Fußball",
+"a": "der",
+"t": "football"
+},
+{
+"w": "Geldbeutel",
+"a": "der",
+"t": "wallet"
+},
+{
+"w": "Geschmack",
+"a": "der",
+"t": "taste"
+},
+{
+"w": "Grund",
+"a": "der",
+"t": "reason"
+},
+{
+"w": "Gürtel",
+"a": "der",
+"t": "belt"
+},
+{
+"w": "Hammer",
+"a": "der",
+"t": "hammer"
+},
+{
+"w": "Handschuh",
+"a": "der",
+"t": "glove"
+},
+{
+"w": "Hase",
+"a": "der",
+"t": "hare"
+},
+{
+"w": "Herd",
+"a": "der",
+"t": "stove"
+},
+{
+"w": "Herr",
+"a": "der",
+"t": "gentleman"
+},
+{
+"w": "Honig",
+"a": "der",
+"t": "honey"
+},
+{
+"w": "Hügel",
+"a": "der",
+"t": "hill"
+},
+{
+"w": "Igel",
+"a": "der",
+"t": "hedgehog"
+},
+{
+"w": "Journalist",
+"a": "der",
+"t": "journalist"
+},
+{
+"w": "Kamm",
+"a": "der",
+"t": "comb"
+},
+{
+"w": "Keller",
+"a": "der",
+"t": "basement"
+},
+{
+"w": "Knochen",
+"a": "der",
+"t": "bone"
+},
+{
+"w": "Knoblauch",
+"a": "der",
+"t": "garlic"
+},
+{
+"w": "Koffer",
+"a": "der",
+"t": "suitcase"
+},
+{
+"w": "Kollege",
+"a": "der",
+"t": "colleague (male)"
+},
+{
+"w": "König",
+"a": "der",
+"t": "king"
+},
+{
+"w": "Kopfhörer",
+"a": "der",
+"t": "headphones"
+},
+{
+"w": "Korb",
+"a": "der",
+"t": "basket"
+},
+{
+"w": "Kuss",
+"a": "der",
+"t": "kiss"
+},
+{
+"w": "Kurs",
+"a": "der",
+"t": "course"
+},
+{
+"w": "Lärm",
+"a": "der",
+"t": "noise"
+},
+{
+"w": "Lastwagen",
+"a": "der",
+"t": "truck"
+},
+{
+"w": "Magen",
+"a": "der",
+"t": "stomach"
+},
+{
+"w": "Mais",
+"a": "der",
+"t": "corn"
+},
+{
+"w": "Maler",
+"a": "der",
+"t": "painter"
+},
+{
+"w": "Manager",
+"a": "der",
+"t": "manager"
+},
+{
+"w": "Mensch",
+"a": "der",
+"t": "human"
+},
+{
+"w": "Mitarbeiter",
+"a": "der",
+"t": "employee"
+},
+{
+"w": "Mittag",
+"a": "der",
+"t": "noon"
+},
+{
+"w": "Montag",
+"a": "der",
+"t": "Monday"
+},
+{
+"w": "Dienstag",
+"a": "der",
+"t": "Tuesday"
+},
+{
+"w": "Mittwoch",
+"a": "der",
+"t": "Wednesday"
+},
+{
+"w": "Donnerstag",
+"a": "der",
+"t": "Thursday"
+},
+{
+"w": "Freitag",
+"a": "der",
+"t": "Friday"
+},
+{
+"w": "Samstag",
+"a": "der",
+"t": "Saturday"
+},
+{
+"w": "Sonntag",
+"a": "der",
+"t": "Sunday"
+},
+{
+"w": "Januar",
+"a": "der",
+"t": "January"
+},
+{
+"w": "Februar",
+"a": "der",
+"t": "February"
+},
+{
+"w": "März",
+"a": "der",
+"t": "March"
+},
+{
+"w": "April",
+"a": "der",
+"t": "April"
+},
+{
+"w": "Mai",
+"a": "der",
+"t": "May"
+},
+{
+"w": "Juni",
+"a": "der",
+"t": "June"
+},
+{
+"w": "Juli",
+"a": "der",
+"t": "July"
+},
+{
+"w": "August",
+"a": "der",
+"t": "August"
+},
+{
+"w": "September",
+"a": "der",
+"t": "September"
+},
+{
+"w": "Oktober",
+"a": "der",
+"t": "October"
+},
+{
+"w": "November",
+"a": "der",
+"t": "November"
+},
+{
+"w": "Dezember",
+"a": "der",
+"t": "December"
+},
+{
+"w": "Norden",
+"a": "der",
+"t": "north"
+},
+{
+"w": "Süden",
+"a": "der",
+"t": "south"
+},
+{
+"w": "Osten",
+"a": "der",
+"t": "east"
+},
+{
+"w": "Westen",
+"a": "der",
+"t": "west"
+},
+{
+"w": "Motor",
+"a": "der",
+"t": "engine"
+},
+{
+"w": "Müll",
+"a": "der",
+"t": "garbage"
+},
+{
+"w": "Muskel",
+"a": "der",
+"t": "muscle"
+},
+{
+"w": "Mut",
+"a": "der",
+"t": "courage"
+},
+{
+"w": "Nachmittag",
+"a": "der",
+"t": "afternoon"
+},
+{
+"w": "Nagel",
+"a": "der",
+"t": "nail"
+},
+{
+"w": "Nebel",
+"a": "der",
+"t": "fog"
+},
+{
+"w": "Neffe",
+"a": "der",
+"t": "nephew"
+},
+{
+"w": "Notfall",
+"a": "der",
+"t": "emergency"
+},
+{
+"w": "Ofen",
+"a": "der",
+"t": "oven"
+},
+{
+"w": "Ohrring",
+"a": "der",
+"t": "earring"
+},
+{
+"w": "Opa",
+"a": "der",
+"t": "grandpa"
+},
+{
+"w": "Ozean",
+"a": "der",
+"t": "ocean"
+},
+{
+"w": "Passagier",
+"a": "der",
+"t": "passenger"
+},
+{
+"w": "Pfirsich",
+"a": "der",
+"t": "peach"
+},
+{
+"w": "Pilot",
+"a": "der",
+"t": "pilot"
+},
+{
+"w": "Pilz",
+"a": "der",
+"t": "mushroom"
+},
+{
+"w": "Planet",
+"a": "der",
+"t": "planet"
+},
+{
+"w": "Polizist",
+"a": "der",
+"t": "police officer"
+},
+{
+"w": "Postbote",
+"a": "der",
+"t": "mail carrier"
+},
+{
+"w": "Regenbogen",
+"a": "der",
+"t": "rainbow"
+},
+{
+"w": "Regenschirm",
+"a": "der",
+"t": "umbrella"
+},
+{
+"w": "Ring",
+"a": "der",
+"t": "ring"
+},
+{
+"w": "Rucksack",
+"a": "der",
+"t": "backpack"
+},
+{
+"w": "Sand",
+"a": "der",
+"t": "sand"
+},
+{
+"w": "Sänger",
+"a": "der",
+"t": "singer"
+},
+{
+"w": "Satz",
+"a": "der",
+"t": "sentence"
+},
+{
+"w": "Schinken",
+"a": "der",
+"t": "ham"
+},
+{
+"w": "Schmerz",
+"a": "der",
+"t": "pain"
+},
+{
+"w": "Schmuck",
+"a": "der",
+"t": "jewelry"
+},
+{
+"w": "Schreibtisch",
+"a": "der",
+"t": "desk"
+},
+{
+"w": "Schritt",
+"a": "der",
+"t": "step"
+},
+{
+"w": "Schüler",
+"a": "der",
+"t": "pupil (male)"
+},
+{
+"w": "Schwanz",
+"a": "der",
+"t": "tail"
+},
+{
+"w": "Senf",
+"a": "der",
+"t": "mustard"
+},
+{
+"w": "Spaß",
+"a": "der",
+"t": "fun"
+},
+{
+"w": "Spaziergang",
+"a": "der",
+"t": "walk"
+},
+{
+"w": "Speck",
+"a": "der",
+"t": "bacon"
+},
+{
+"w": "Spielplatz",
+"a": "der",
+"t": "playground"
+},
+{
+"w": "Spinat",
+"a": "der",
+"t": "spinach"
+},
+{
+"w": "Stadtplan",
+"a": "der",
+"t": "city map"
+},
+{
+"w": "Stau",
+"a": "der",
+"t": "traffic jam"
+},
+{
+"w": "Stein",
+"a": "der",
+"t": "stone"
+},
+{
+"w": "Stiefel",
+"a": "der",
+"t": "boot"
+},
+{
+"w": "Strom",
+"a": "der",
+"t": "electricity"
+},
+{
+"w": "Student",
+"a": "der",
+"t": "student (male)"
+},
+{
+"w": "Sturm",
+"a": "der",
+"t": "storm"
+},
+{
+"w": "Tanz",
+"a": "der",
+"t": "dance"
+},
+{
+"w": "Taschenrechner",
+"a": "der",
+"t": "calculator"
+},
+{
+"w": "Tiger",
+"a": "der",
+"t": "tiger"
+},
+{
+"w": "Tourist",
+"a": "der",
+"t": "tourist"
+},
+{
+"w": "Trainer",
+"a": "der",
+"t": "coach"
+},
+{
+"w": "Traum",
+"a": "der",
+"t": "dream"
+},
+{
+"w": "Treffpunkt",
+"a": "der",
+"t": "meeting point"
+},
+{
+"w": "Tunnel",
+"a": "der",
+"t": "tunnel"
+},
+{
+"w": "Umzug",
+"a": "der",
+"t": "move (house)"
+},
+{
+"w": "Unfall",
+"a": "der",
+"t": "accident"
+},
+{
+"w": "Unterricht",
+"a": "der",
+"t": "lessons"
+},
+{
+"w": "Unterschied",
+"a": "der",
+"t": "difference"
+},
+{
+"w": "Vertrag",
+"a": "der",
+"t": "contract"
+},
+{
+"w": "Verkäufer",
+"a": "der",
+"t": "salesperson (male)"
+},
+{
+"w": "Verkehr",
+"a": "der",
+"t": "traffic"
+},
+{
+"w": "Vorhang",
+"a": "der",
+"t": "curtain"
+},
+{
+"w": "Vorname",
+"a": "der",
+"t": "first name"
+},
+{
+"w": "Wal",
+"a": "der",
+"t": "whale"
+},
+{
+"w": "Wecker",
+"a": "der",
+"t": "alarm clock"
+},
+{
+"w": "Weg",
+"a": "der",
+"t": "way"
+},
+{
+"w": "Weihnachtsbaum",
+"a": "der",
+"t": "Christmas tree"
+},
+{
+"w": "Wissenschaftler",
+"a": "der",
+"t": "scientist"
+},
+{
+"w": "Witz",
+"a": "der",
+"t": "joke"
+},
+{
+"w": "Wolf",
+"a": "der",
+"t": "wolf"
+},
+{
+"w": "Wunsch",
+"a": "der",
+"t": "wish"
+},
+{
+"w": "Zaun",
+"a": "der",
+"t": "fence"
+},
+{
+"w": "Zettel",
+"a": "der",
+"t": "note (paper)"
+},
+{
+"w": "Zoo",
+"a": "der",
+"t": "zoo"
+},
+{
+"w": "Zahnarzt",
+"a": "der",
+"t": "dentist"
+},
+{
+"w": "Großvater",
+"a": "der",
+"t": "grandfather"
+},
+{
+"w": "Ehemann",
+"a": "der",
+"t": "husband"
+},
+{
+"w": "Kakao",
+"a": "der",
+"t": "cocoa"
+},
+{
+"w": "Keks",
+"a": "der",
+"t": "cookie"
+},
+{
+"w": "Lachs",
+"a": "der",
+"t": "salmon"
+},
+{
+"w": "Pudding",
+"a": "der",
+"t": "pudding"
+},
+{
+"w": "Zimt",
+"a": "der",
+"t": "cinnamon"
+},
+{
+"w": "Essig",
+"a": "der",
+"t": "vinegar"
+},
+{
+"w": "Toast",
+"a": "der",
+"t": "toast"
+},
+{
+"w": "Burger",
+"a": "der",
+"t": "burger"
+},
+{
+"w": "Schalter",
+"a": "der",
+"t": "switch"
+},
+{
+"w": "Stecker",
+"a": "der",
+"t": "plug"
+},
+{
+"w": "Akku",
+"a": "der",
+"t": "rechargeable battery"
+},
+{
+"w": "Monitor",
+"a": "der",
+"t": "monitor"
+},
+{
+"w": "Parkplatz",
+"a": "der",
+"t": "parking lot"
+},
+{
+"w": "Hubschrauber",
+"a": "der",
+"t": "helicopter"
+},
+{
+"w": "Roller",
+"a": "der",
+"t": "scooter"
+},
+{
+"w": "Fußgänger",
+"a": "der",
+"t": "pedestrian"
+},
+{
+"w": "Bauch",
+"a": "der",
+"t": "belly"
+},
+{
+"w": "Ellbogen",
+"a": "der",
+"t": "elbow"
+},
+{
+"w": "Affe",
+"a": "der",
+"t": "monkey"
+},
+{
+"w": "Bär",
+"a": "der",
+"t": "bear"
+},
+{
+"w": "Elefant",
+"a": "der",
+"t": "elephant"
+},
+{
+"w": "Fuchs",
+"a": "der",
+"t": "fox"
+},
+{
+"w": "Hahn",
+"a": "der",
+"t": "rooster"
+},
+{
+"w": "Hai",
+"a": "der",
+"t": "shark"
+},
+{
+"w": "Käfer",
+"a": "der",
+"t": "beetle"
+},
+{
+"w": "Papagei",
+"a": "der",
+"t": "parrot"
+},
+{
+"w": "Pinguin",
+"a": "der",
+"t": "penguin"
+},
+{
+"w": "Schmetterling",
+"a": "der",
+"t": "butterfly"
+},
+{
+"w": "Adler",
+"a": "der",
+"t": "eagle"
+},
+{
+"w": "Delfin",
+"a": "der",
+"t": "dolphin"
+},
+{
+"w": "Stier",
+"a": "der",
+"t": "bull"
+},
+{
+"w": "Weltraum",
+"a": "der",
+"t": "outer space"
+},
+{
+"w": "Vulkan",
+"a": "der",
+"t": "volcano"
+},
+{
+"w": "Wasserfall",
+"a": "der",
+"t": "waterfall"
+},
+{
+"w": "Kontinent",
+"a": "der",
+"t": "continent"
+},
+{
+"w": "Felsen",
+"a": "der",
+"t": "rock"
+},
+{
+"w": "Mechaniker",
+"a": "der",
+"t": "mechanic"
+},
+{
+"w": "Ingenieur",
+"a": "der",
+"t": "engineer"
+},
+{
+"w": "Anwalt",
+"a": "der",
+"t": "lawyer"
+},
+{
+"w": "Architekt",
+"a": "der",
+"t": "architect"
+},
+{
+"w": "Programmierer",
+"a": "der",
+"t": "programmer"
+},
+{
+"w": "Schauspieler",
+"a": "der",
+"t": "actor"
+},
+{
+"w": "Künstler",
+"a": "der",
+"t": "artist"
+},
+{
+"w": "Musiker",
+"a": "der",
+"t": "musician"
+},
+{
+"w": "Fotograf",
+"a": "der",
+"t": "photographer"
+},
+{
+"w": "Elektriker",
+"a": "der",
+"t": "electrician"
+},
+{
+"w": "Metzger",
+"a": "der",
+"t": "butcher"
+},
+{
+"w": "Gärtner",
+"a": "der",
+"t": "gardener"
+},
+{
+"w": "Apotheker",
+"a": "der",
+"t": "pharmacist"
+},
+{
+"w": "Krankenpfleger",
+"a": "der",
+"t": "nurse (male)"
+},
+{
+"w": "Übersetzer",
+"a": "der",
+"t": "translator"
+},
+{
+"w": "Sportler",
+"a": "der",
+"t": "athlete"
+},
+{
+"w": "Cousin",
+"a": "der",
+"t": "cousin (male)"
+},
+{
+"w": "Junge",
+"a": "der",
+"t": "boy"
+},
+{
+"w": "Morgen",
+"a": "der",
+"t": "morning"
+},
+{
+"w": "Abfahrt",
+"a": "die",
+"t": "departure"
+},
+{
+"w": "Ankunft",
+"a": "die",
+"t": "arrival"
+},
+{
+"w": "Ameise",
+"a": "die",
+"t": "ant"
+},
+{
+"w": "Angst",
+"a": "die",
+"t": "fear"
+},
+{
+"w": "Anmeldung",
+"a": "die",
+"t": "registration"
+},
+{
+"w": "Anzeige",
+"a": "die",
+"t": "advertisement"
+},
+{
+"w": "Armbanduhr",
+"a": "die",
+"t": "wristwatch"
+},
+{
+"w": "Art",
+"a": "die",
+"t": "kind"
+},
+{
+"w": "Ärztin",
+"a": "die",
+"t": "doctor (female)"
+},
+{
+"w": "Aufgabe",
+"a": "die",
+"t": "task"
+},
+{
+"w": "Ausbildung",
+"a": "die",
+"t": "vocational training"
+},
+{
+"w": "Ausstellung",
+"a": "die",
+"t": "exhibition"
+},
+{
+"w": "Autobahn",
+"a": "die",
+"t": "motorway"
+},
+{
+"w": "Bäckerei",
+"a": "die",
+"t": "bakery"
+},
+{
+"w": "Badewanne",
+"a": "die",
+"t": "bathtub"
+},
+{
+"w": "Bahn",
+"a": "die",
+"t": "railway"
+},
+{
+"w": "Batterie",
+"a": "die",
+"t": "battery"
+},
+{
+"w": "Bewerbung",
+"a": "die",
+"t": "job application"
+},
+{
+"w": "Beziehung",
+"a": "die",
+"t": "relationship"
+},
+{
+"w": "Bibliothek",
+"a": "die",
+"t": "library"
+},
+{
+"w": "Biene",
+"a": "die",
+"t": "bee"
+},
+{
+"w": "Bohne",
+"a": "die",
+"t": "bean"
+},
+{
+"w": "Botschaft",
+"a": "die",
+"t": "embassy"
+},
+{
+"w": "Briefmarke",
+"a": "die",
+"t": "stamp"
+},
+{
+"w": "Brust",
+"a": "die",
+"t": "chest"
+},
+{
+"w": "Bürste",
+"a": "die",
+"t": "brush"
+},
+{
+"w": "Cousine",
+"a": "die",
+"t": "cousin (female)"
+},
+{
+"w": "Creme",
+"a": "die",
+"t": "cream (cosmetic)"
+},
+{
+"w": "Decke",
+"a": "die",
+"t": "blanket"
+},
+{
+"w": "Dose",
+"a": "die",
+"t": "can"
+},
+{
+"w": "Ehefrau",
+"a": "die",
+"t": "wife"
+},
+{
+"w": "Einladung",
+"a": "die",
+"t": "invitation"
+},
+{
+"w": "Eintrittskarte",
+"a": "die",
+"t": "admission ticket"
+},
+{
+"w": "Ente",
+"a": "die",
+"t": "duck"
+},
+{
+"w": "Entscheidung",
+"a": "die",
+"t": "decision"
+},
+{
+"w": "Entschuldigung",
+"a": "die",
+"t": "apology"
+},
+{
+"w": "Erfahrung",
+"a": "die",
+"t": "experience"
+},
+{
+"w": "Erinnerung",
+"a": "die",
+"t": "memory"
+},
+{
+"w": "Erkältung",
+"a": "die",
+"t": "cold (illness)"
+},
+{
+"w": "Eule",
+"a": "die",
+"t": "owl"
+},
+{
+"w": "Fabrik",
+"a": "die",
+"t": "factory"
+},
+{
+"w": "Feier",
+"a": "die",
+"t": "celebration"
+},
+{
+"w": "Firma",
+"a": "die",
+"t": "company"
+},
+{
+"w": "Fliege",
+"a": "die",
+"t": "fly (insect)"
+},
+{
+"w": "Freiheit",
+"a": "die",
+"t": "freedom"
+},
+{
+"w": "Freude",
+"a": "die",
+"t": "joy"
+},
+{
+"w": "Freundschaft",
+"a": "die",
+"t": "friendship"
+},
+{
+"w": "Frisur",
+"a": "die",
+"t": "hairstyle"
+},
+{
+"w": "Garage",
+"a": "die",
+"t": "garage"
+},
+{
+"w": "Geduld",
+"a": "die",
+"t": "patience"
+},
+{
+"w": "Gefahr",
+"a": "die",
+"t": "danger"
+},
+{
+"w": "Gitarre",
+"a": "die",
+"t": "guitar"
+},
+{
+"w": "Grenze",
+"a": "die",
+"t": "border"
+},
+{
+"w": "Grippe",
+"a": "die",
+"t": "flu"
+},
+{
+"w": "Größe",
+"a": "die",
+"t": "size"
+},
+{
+"w": "Großmutter",
+"a": "die",
+"t": "grandmother"
+},
+{
+"w": "Gruppe",
+"a": "die",
+"t": "group"
+},
+{
+"w": "Haltestelle",
+"a": "die",
+"t": "stop (bus/tram)"
+},
+{
+"w": "Haut",
+"a": "die",
+"t": "skin"
+},
+{
+"w": "Heizung",
+"a": "die",
+"t": "heating"
+},
+{
+"w": "Hilfe",
+"a": "die",
+"t": "help"
+},
+{
+"w": "Himbeere",
+"a": "die",
+"t": "raspberry"
+},
+{
+"w": "Hitze",
+"a": "die",
+"t": "heat"
+},
+{
+"w": "Hoffnung",
+"a": "die",
+"t": "hope"
+},
+{
+"w": "Höhle",
+"a": "die",
+"t": "cave"
+},
+{
+"w": "Information",
+"a": "die",
+"t": "information"
+},
+{
+"w": "Kälte",
+"a": "die",
+"t": "cold"
+},
+{
+"w": "Karotte",
+"a": "die",
+"t": "carrot"
+},
+{
+"w": "Karte",
+"a": "die",
+"t": "card"
+},
+{
+"w": "Katastrophe",
+"a": "die",
+"t": "disaster"
+},
+{
+"w": "Kerze",
+"a": "die",
+"t": "candle"
+},
+{
+"w": "Kindheit",
+"a": "die",
+"t": "childhood"
+},
+{
+"w": "Klimaanlage",
+"a": "die",
+"t": "air conditioning"
+},
+{
+"w": "Klingel",
+"a": "die",
+"t": "doorbell"
+},
+{
+"w": "Kollegin",
+"a": "die",
+"t": "colleague (female)"
+},
+{
+"w": "Konferenz",
+"a": "die",
+"t": "conference"
+},
+{
+"w": "Krankheit",
+"a": "die",
+"t": "illness"
+},
+{
+"w": "Krawatte",
+"a": "die",
+"t": "tie"
+},
+{
+"w": "Kreuzung",
+"a": "die",
+"t": "crossroads"
+},
+{
+"w": "Kuh",
+"a": "die",
+"t": "cow"
+},
+{
+"w": "Kunst",
+"a": "die",
+"t": "art"
+},
+{
+"w": "Küste",
+"a": "die",
+"t": "coast"
+},
+{
+"w": "Landschaft",
+"a": "die",
+"t": "landscape"
+},
+{
+"w": "Laune",
+"a": "die",
+"t": "mood"
+},
+{
+"w": "Lektion",
+"a": "die",
+"t": "lesson"
+},
+{
+"w": "Lippe",
+"a": "die",
+"t": "lip"
+},
+{
+"w": "Liste",
+"a": "die",
+"t": "list"
+},
+{
+"w": "Literatur",
+"a": "die",
+"t": "literature"
+},
+{
+"w": "Lösung",
+"a": "die",
+"t": "solution"
+},
+{
+"w": "Mahlzeit",
+"a": "die",
+"t": "meal"
+},
+{
+"w": "Mail",
+"a": "die",
+"t": "email"
+},
+{
+"w": "Marke",
+"a": "die",
+"t": "brand"
+},
+{
+"w": "Maschine",
+"a": "die",
+"t": "machine"
+},
+{
+"w": "Mauer",
+"a": "die",
+"t": "wall (outdoor)"
+},
+{
+"w": "Medizin",
+"a": "die",
+"t": "medicine"
+},
+{
+"w": "Meinung",
+"a": "die",
+"t": "opinion"
+},
+{
+"w": "Miete",
+"a": "die",
+"t": "rent"
+},
+{
+"w": "Mikrowelle",
+"a": "die",
+"t": "microwave"
+},
+{
+"w": "Mode",
+"a": "die",
+"t": "fashion"
+},
+{
+"w": "Möglichkeit",
+"a": "die",
+"t": "possibility"
+},
+{
+"w": "Mücke",
+"a": "die",
+"t": "mosquito"
+},
+{
+"w": "Mütze",
+"a": "die",
+"t": "cap (hat)"
+},
+{
+"w": "Nachricht",
+"a": "die",
+"t": "message"
+},
+{
+"w": "Nichte",
+"a": "die",
+"t": "niece"
+},
+{
+"w": "Nudel",
+"a": "die",
+"t": "noodle"
+},
+{
+"w": "Nuss",
+"a": "die",
+"t": "nut"
+},
+{
+"w": "Oma",
+"a": "die",
+"t": "grandma"
+},
+{
+"w": "Oper",
+"a": "die",
+"t": "opera"
+},
+{
+"w": "Person",
+"a": "die",
+"t": "person"
+},
+{
+"w": "Pfanne",
+"a": "die",
+"t": "pan"
+},
+{
+"w": "Politik",
+"a": "die",
+"t": "politics"
+},
+{
+"w": "Praxis",
+"a": "die",
+"t": "doctor's office"
+},
+{
+"w": "Puppe",
+"a": "die",
+"t": "doll"
+},
+{
+"w": "Quittung",
+"a": "die",
+"t": "receipt"
+},
+{
+"w": "Rakete",
+"a": "die",
+"t": "rocket"
+},
+{
+"w": "Regierung",
+"a": "die",
+"t": "government"
+},
+{
+"w": "Reparatur",
+"a": "die",
+"t": "repair"
+},
+{
+"w": "Richtung",
+"a": "die",
+"t": "direction"
+},
+{
+"w": "Rose",
+"a": "die",
+"t": "rose"
+},
+{
+"w": "Sahne",
+"a": "die",
+"t": "cream (dairy)"
+},
+{
+"w": "Schere",
+"a": "die",
+"t": "scissors"
+},
+{
+"w": "Schildkröte",
+"a": "die",
+"t": "turtle"
+},
+{
+"w": "Schlange",
+"a": "die",
+"t": "snake"
+},
+{
+"w": "Schnecke",
+"a": "die",
+"t": "snail"
+},
+{
+"w": "Schraube",
+"a": "die",
+"t": "screw"
+},
+{
+"w": "Schublade",
+"a": "die",
+"t": "drawer"
+},
+{
+"w": "Schulter",
+"a": "die",
+"t": "shoulder"
+},
+{
+"w": "Schüssel",
+"a": "die",
+"t": "bowl"
+},
+{
+"w": "Schwierigkeit",
+"a": "die",
+"t": "difficulty"
+},
+{
+"w": "Sehenswürdigkeit",
+"a": "die",
+"t": "sight (tourist)"
+},
+{
+"w": "Serie",
+"a": "die",
+"t": "series"
+},
+{
+"w": "Serviette",
+"a": "die",
+"t": "napkin"
+},
+{
+"w": "Sicherheit",
+"a": "die",
+"t": "safety"
+},
+{
+"w": "Sitzung",
+"a": "die",
+"t": "session"
+},
+{
+"w": "Sonnenbrille",
+"a": "die",
+"t": "sunglasses"
+},
+{
+"w": "Sorge",
+"a": "die",
+"t": "worry"
+},
+{
+"w": "Spinne",
+"a": "die",
+"t": "spider"
+},
+{
+"w": "Stelle",
+"a": "die",
+"t": "job position"
+},
+{
+"w": "Stirn",
+"a": "die",
+"t": "forehead"
+},
+{
+"w": "Studentin",
+"a": "die",
+"t": "student (female)"
+},
+{
+"w": "Tafel",
+"a": "die",
+"t": "board"
+},
+{
+"w": "Tablette",
+"a": "die",
+"t": "pill"
+},
+{
+"w": "Tankstelle",
+"a": "die",
+"t": "gas station"
+},
+{
+"w": "Tanne",
+"a": "die",
+"t": "fir tree"
+},
+{
+"w": "Taste",
+"a": "die",
+"t": "key (button)"
+},
+{
+"w": "Technik",
+"a": "die",
+"t": "technology"
+},
+{
+"w": "Temperatur",
+"a": "die",
+"t": "temperature"
+},
+{
+"w": "Terrasse",
+"a": "die",
+"t": "terrace"
+},
+{
+"w": "Tour",
+"a": "die",
+"t": "tour"
+},
+{
+"w": "Tradition",
+"a": "die",
+"t": "tradition"
+},
+{
+"w": "Träne",
+"a": "die",
+"t": "tear (crying)"
+},
+{
+"w": "Traube",
+"a": "die",
+"t": "grape"
+},
+{
+"w": "Tüte",
+"a": "die",
+"t": "plastic bag"
+},
+{
+"w": "Übung",
+"a": "die",
+"t": "exercise"
+},
+{
+"w": "Umwelt",
+"a": "die",
+"t": "environment"
+},
+{
+"w": "Unterkunft",
+"a": "die",
+"t": "accommodation"
+},
+{
+"w": "Unterschrift",
+"a": "die",
+"t": "signature"
+},
+{
+"w": "Untersuchung",
+"a": "die",
+"t": "investigation"
+},
+{
+"w": "Vase",
+"a": "die",
+"t": "vase"
+},
+{
+"w": "Veranstaltung",
+"a": "die",
+"t": "event"
+},
+{
+"w": "Verantwortung",
+"a": "die",
+"t": "responsibility"
+},
+{
+"w": "Vergangenheit",
+"a": "die",
+"t": "past"
+},
+{
+"w": "Verletzung",
+"a": "die",
+"t": "injury"
+},
+{
+"w": "Verspätung",
+"a": "die",
+"t": "delay"
+},
+{
+"w": "Versicherung",
+"a": "die",
+"t": "insurance"
+},
+{
+"w": "Wäsche",
+"a": "die",
+"t": "laundry"
+},
+{
+"w": "Waschmaschine",
+"a": "die",
+"t": "washing machine"
+},
+{
+"w": "Werbung",
+"a": "die",
+"t": "advertising"
+},
+{
+"w": "Werkstatt",
+"a": "die",
+"t": "workshop"
+},
+{
+"w": "Wiese",
+"a": "die",
+"t": "meadow"
+},
+{
+"w": "Wirtschaft",
+"a": "die",
+"t": "economy"
+},
+{
+"w": "Wissenschaft",
+"a": "die",
+"t": "science"
+},
+{
+"w": "Wunde",
+"a": "die",
+"t": "wound"
+},
+{
+"w": "Wut",
+"a": "die",
+"t": "anger"
+},
+{
+"w": "Zahnbürste",
+"a": "die",
+"t": "toothbrush"
+},
+{
+"w": "Zahnpasta",
+"a": "die",
+"t": "toothpaste"
+},
+{
+"w": "Zeichnung",
+"a": "die",
+"t": "drawing"
+},
+{
+"w": "Zeitschrift",
+"a": "die",
+"t": "magazine"
+},
+{
+"w": "Ziege",
+"a": "die",
+"t": "goat"
+},
+{
+"w": "Zigarette",
+"a": "die",
+"t": "cigarette"
+},
+{
+"w": "Zukunft",
+"a": "die",
+"t": "future"
+},
+{
+"w": "Zunge",
+"a": "die",
+"t": "tongue"
+},
+{
+"w": "Hauptstadt",
+"a": "die",
+"t": "capital city"
+},
+{
+"w": "Nation",
+"a": "die",
+"t": "nation"
+},
+{
+"w": "Grammatik",
+"a": "die",
+"t": "grammar"
+},
+{
+"w": "Vokabel",
+"a": "die",
+"t": "vocabulary word"
+},
+{
+"w": "Sprachschule",
+"a": "die",
+"t": "language school"
+},
+{
+"w": "Hausaufgabe",
+"a": "die",
+"t": "homework"
+},
+{
+"w": "Kreide",
+"a": "die",
+"t": "chalk"
+},
+{
+"w": "Note",
+"a": "die",
+"t": "grade (mark)"
+},
+{
+"w": "Wange",
+"a": "die",
+"t": "cheek"
+},
+{
+"w": "Leber",
+"a": "die",
+"t": "liver"
+},
+{
+"w": "Lunge",
+"a": "die",
+"t": "lung"
+},
+{
+"w": "Niere",
+"a": "die",
+"t": "kidney"
+},
+{
+"w": "Hüfte",
+"a": "die",
+"t": "hip"
+},
+{
+"w": "Faust",
+"a": "die",
+"t": "fist"
+},
+{
+"w": "Taube",
+"a": "die",
+"t": "pigeon"
+},
+{
+"w": "Giraffe",
+"a": "die",
+"t": "giraffe"
+},
+{
+"w": "Gans",
+"a": "die",
+"t": "goose"
+},
+{
+"w": "Ratte",
+"a": "die",
+"t": "rat"
+},
+{
+"w": "Möwe",
+"a": "die",
+"t": "seagull"
+},
+{
+"w": "Ananas",
+"a": "die",
+"t": "pineapple"
+},
+{
+"w": "Aprikose",
+"a": "die",
+"t": "apricot"
+},
+{
+"w": "Melone",
+"a": "die",
+"t": "melon"
+},
+{
+"w": "Pflaume",
+"a": "die",
+"t": "plum"
+},
+{
+"w": "Marmelade",
+"a": "die",
+"t": "jam"
+},
+{
+"w": "Soße",
+"a": "die",
+"t": "sauce"
+},
+{
+"w": "Brezel",
+"a": "die",
+"t": "pretzel"
+},
+{
+"w": "Speisekarte",
+"a": "die",
+"t": "menu"
+},
+{
+"w": "Vorspeise",
+"a": "die",
+"t": "starter"
+},
+{
+"w": "Nachspeise",
+"a": "die",
+"t": "dessert"
+},
+{
+"w": "Steckdose",
+"a": "die",
+"t": "socket"
+},
+{
+"w": "Glühbirne",
+"a": "die",
+"t": "light bulb"
+},
+{
+"w": "Fernbedienung",
+"a": "die",
+"t": "remote control"
+},
+{
+"w": "Tapete",
+"a": "die",
+"t": "wallpaper"
+},
+{
+"w": "Kleidung",
+"a": "die",
+"t": "clothing"
+},
+{
+"w": "Handtasche",
+"a": "die",
+"t": "handbag"
+},
+{
+"w": "Metzgerei",
+"a": "die",
+"t": "butcher's shop"
+},
+{
+"w": "Buchhandlung",
+"a": "die",
+"t": "bookstore"
+},
+{
+"w": "Innenstadt",
+"a": "die",
+"t": "downtown"
+},
+{
+"w": "Fußgängerzone",
+"a": "die",
+"t": "pedestrian zone"
+},
+{
+"w": "Altstadt",
+"a": "die",
+"t": "old town"
+},
+{
+"w": "Kneipe",
+"a": "die",
+"t": "pub"
+},
+{
+"w": "Bar",
+"a": "die",
+"t": "bar"
+},
+{
+"w": "Galerie",
+"a": "die",
+"t": "gallery"
+},
+{
+"w": "Erdnuss",
+"a": "die",
+"t": "peanut"
+},
+{
+"w": "Wassermelone",
+"a": "die",
+"t": "watermelon"
+},
+{
+"w": "Uhrzeit",
+"a": "die",
+"t": "time of day"
+},
+{
+"w": "Postkarte",
+"a": "die",
+"t": "postcard"
+},
+{
+"w": "Abenteuer",
+"a": "das",
+"t": "adventure"
+},
+{
+"w": "Abitur",
+"a": "das",
+"t": "high school diploma"
+},
+{
+"w": "Alter",
+"a": "das",
+"t": "age"
+},
+{
+"w": "Angebot",
+"a": "das",
+"t": "offer"
+},
+{
+"w": "Argument",
+"a": "das",
+"t": "argument"
+},
+{
+"w": "Ausland",
+"a": "das",
+"t": "abroad"
+},
+{
+"w": "Ballett",
+"a": "das",
+"t": "ballet"
+},
+{
+"w": "Bedürfnis",
+"a": "das",
+"t": "need"
+},
+{
+"w": "Beispiel",
+"a": "das",
+"t": "example"
+},
+{
+"w": "Bier",
+"a": "das",
+"t": "beer"
+},
+{
+"w": "Blatt",
+"a": "das",
+"t": "leaf"
+},
+{
+"w": "Blut",
+"a": "das",
+"t": "blood"
+},
+{
+"w": "Boot",
+"a": "das",
+"t": "boat"
+},
+{
+"w": "Brett",
+"a": "das",
+"t": "board (wooden)"
+},
+{
+"w": "Brötchen",
+"a": "das",
+"t": "bread roll"
+},
+{
+"w": "Bügeleisen",
+"a": "das",
+"t": "iron (appliance)"
+},
+{
+"w": "Café",
+"a": "das",
+"t": "café"
+},
+{
+"w": "Denkmal",
+"a": "das",
+"t": "monument"
+},
+{
+"w": "Ding",
+"a": "das",
+"t": "thing"
+},
+{
+"w": "Dokument",
+"a": "das",
+"t": "document"
+},
+{
+"w": "Drama",
+"a": "das",
+"t": "drama"
+},
+{
+"w": "Dreieck",
+"a": "das",
+"t": "triangle"
+},
+{
+"w": "Einkommen",
+"a": "das",
+"t": "income"
+},
+{
+"w": "Einzelzimmer",
+"a": "das",
+"t": "single room"
+},
+{
+"w": "Eisen",
+"a": "das",
+"t": "iron (metal)"
+},
+{
+"w": "Element",
+"a": "das",
+"t": "element"
+},
+{
+"w": "Erdgeschoss",
+"a": "das",
+"t": "ground floor"
+},
+{
+"w": "Ereignis",
+"a": "das",
+"t": "occurrence"
+},
+{
+"w": "Erlebnis",
+"a": "das",
+"t": "memorable experience"
+},
+{
+"w": "Examen",
+"a": "das",
+"t": "final exam"
+},
+{
+"w": "Experiment",
+"a": "das",
+"t": "experiment"
+},
+{
+"w": "Fach",
+"a": "das",
+"t": "school subject"
+},
+{
+"w": "Fahrzeug",
+"a": "das",
+"t": "vehicle"
+},
+{
+"w": "Feld",
+"a": "das",
+"t": "field"
+},
+{
+"w": "Feuer",
+"a": "das",
+"t": "fire"
+},
+{
+"w": "Feuerzeug",
+"a": "das",
+"t": "lighter"
+},
+{
+"w": "Fieber",
+"a": "das",
+"t": "fever"
+},
+{
+"w": "Finale",
+"a": "das",
+"t": "final"
+},
+{
+"w": "Fest",
+"a": "das",
+"t": "festival"
+},
+{
+"w": "Futter",
+"a": "das",
+"t": "animal feed"
+},
+{
+"w": "Gebäck",
+"a": "das",
+"t": "pastries"
+},
+{
+"w": "Gebäude",
+"a": "das",
+"t": "building"
+},
+{
+"w": "Gebirge",
+"a": "das",
+"t": "mountain range"
+},
+{
+"w": "Gedicht",
+"a": "das",
+"t": "poem"
+},
+{
+"w": "Gefängnis",
+"a": "das",
+"t": "prison"
+},
+{
+"w": "Gehirn",
+"a": "das",
+"t": "brain"
+},
+{
+"w": "Gemälde",
+"a": "das",
+"t": "painting"
+},
+{
+"w": "Genie",
+"a": "das",
+"t": "genius"
+},
+{
+"w": "Gericht",
+"a": "das",
+"t": "court / dish"
+},
+{
+"w": "Geräusch",
+"a": "das",
+"t": "sound"
+},
+{
+"w": "Gerät",
+"a": "das",
+"t": "device"
+},
+{
+"w": "Geschäft",
+"a": "das",
+"t": "store"
+},
+{
+"w": "Geschirr",
+"a": "das",
+"t": "dishes"
+},
+{
+"w": "Geschlecht",
+"a": "das",
+"t": "gender"
+},
+{
+"w": "Gesetz",
+"a": "das",
+"t": "law"
+},
+{
+"w": "Gespenst",
+"a": "das",
+"t": "ghost"
+},
+{
+"w": "Getreide",
+"a": "das",
+"t": "grain"
+},
+{
+"w": "Gewicht",
+"a": "das",
+"t": "weight"
+},
+{
+"w": "Gewitter",
+"a": "das",
+"t": "thunderstorm"
+},
+{
+"w": "Gift",
+"a": "das",
+"t": "poison"
+},
+{
+"w": "Gleis",
+"a": "das",
+"t": "track"
+},
+{
+"w": "Gras",
+"a": "das",
+"t": "grass"
+},
+{
+"w": "Grab",
+"a": "das",
+"t": "grave"
+},
+{
+"w": "Grundstück",
+"a": "das",
+"t": "plot of land"
+},
+{
+"w": "Gymnasium",
+"a": "das",
+"t": "grammar school"
+},
+{
+"w": "Hallenbad",
+"a": "das",
+"t": "indoor pool"
+},
+{
+"w": "Handtuch",
+"a": "das",
+"t": "towel"
+},
+{
+"w": "Handwerk",
+"a": "das",
+"t": "craft"
+},
+{
+"w": "Hindernis",
+"a": "das",
+"t": "obstacle"
+},
+{
+"w": "Hochhaus",
+"a": "das",
+"t": "high-rise"
+},
+{
+"w": "Holz",
+"a": "das",
+"t": "wood"
+},
+{
+"w": "Horn",
+"a": "das",
+"t": "horn"
+},
+{
+"w": "Interesse",
+"a": "das",
+"t": "interest"
+},
+{
+"w": "Interview",
+"a": "das",
+"t": "interview"
+},
+{
+"w": "Jahrhundert",
+"a": "das",
+"t": "century"
+},
+{
+"w": "Jahrzehnt",
+"a": "das",
+"t": "decade"
+},
+{
+"w": "Kabel",
+"a": "das",
+"t": "cable"
+},
+{
+"w": "Kalb",
+"a": "das",
+"t": "calf"
+},
+{
+"w": "Kamel",
+"a": "das",
+"t": "camel"
+},
+{
+"w": "Kaninchen",
+"a": "das",
+"t": "rabbit"
+},
+{
+"w": "Kapitel",
+"a": "das",
+"t": "chapter"
+},
+{
+"w": "Klima",
+"a": "das",
+"t": "climate"
+},
+{
+"w": "Kloster",
+"a": "das",
+"t": "monastery"
+},
+{
+"w": "Knie",
+"a": "das",
+"t": "knee"
+},
+{
+"w": "Kompliment",
+"a": "das",
+"t": "compliment"
+},
+{
+"w": "Konto",
+"a": "das",
+"t": "bank account"
+},
+{
+"w": "Kostüm",
+"a": "das",
+"t": "costume"
+},
+{
+"w": "Kreuz",
+"a": "das",
+"t": "cross"
+},
+{
+"w": "Krokodil",
+"a": "das",
+"t": "crocodile"
+},
+{
+"w": "Labor",
+"a": "das",
+"t": "laboratory"
+},
+{
+"w": "Lager",
+"a": "das",
+"t": "warehouse"
+},
+{
+"w": "Lamm",
+"a": "das",
+"t": "lamb"
+},
+{
+"w": "Leder",
+"a": "das",
+"t": "leather"
+},
+{
+"w": "Lehrbuch",
+"a": "das",
+"t": "textbook"
+},
+{
+"w": "Lexikon",
+"a": "das",
+"t": "encyclopedia"
+},
+{
+"w": "Lineal",
+"a": "das",
+"t": "ruler"
+},
+{
+"w": "Loch",
+"a": "das",
+"t": "hole"
+},
+{
+"w": "Lob",
+"a": "das",
+"t": "praise"
+},
+{
+"w": "Los",
+"a": "das",
+"t": "lottery ticket"
+},
+{
+"w": "Mal",
+"a": "das",
+"t": "time (occasion)"
+},
+{
+"w": "Material",
+"a": "das",
+"t": "material"
+},
+{
+"w": "Medikament",
+"a": "das",
+"t": "medication"
+},
+{
+"w": "Mehl",
+"a": "das",
+"t": "flour"
+},
+{
+"w": "Metall",
+"a": "das",
+"t": "metal"
+},
+{
+"w": "Mitglied",
+"a": "das",
+"t": "member"
+},
+{
+"w": "Mittel",
+"a": "das",
+"t": "means"
+},
+{
+"w": "Modell",
+"a": "das",
+"t": "model"
+},
+{
+"w": "Motorrad",
+"a": "das",
+"t": "motorcycle"
+},
+{
+"w": "Musical",
+"a": "das",
+"t": "musical"
+},
+{
+"w": "Muster",
+"a": "das",
+"t": "pattern"
+},
+{
+"w": "Nest",
+"a": "das",
+"t": "nest"
+},
+{
+"w": "Netz",
+"a": "das",
+"t": "net"
+},
+{
+"w": "Nilpferd",
+"a": "das",
+"t": "hippo"
+},
+{
+"w": "Öl",
+"a": "das",
+"t": "oil"
+},
+{
+"w": "Orchester",
+"a": "das",
+"t": "orchestra"
+},
+{
+"w": "Paar",
+"a": "das",
+"t": "couple"
+},
+{
+"w": "Paradies",
+"a": "das",
+"t": "paradise"
+},
+{
+"w": "Parfüm",
+"a": "das",
+"t": "perfume"
+},
+{
+"w": "Parlament",
+"a": "das",
+"t": "parliament"
+},
+{
+"w": "Personal",
+"a": "das",
+"t": "staff"
+},
+{
+"w": "Pflaster",
+"a": "das",
+"t": "band-aid"
+},
+{
+"w": "Plakat",
+"a": "das",
+"t": "poster"
+},
+{
+"w": "Praktikum",
+"a": "das",
+"t": "internship"
+},
+{
+"w": "Prinzip",
+"a": "das",
+"t": "principle"
+},
+{
+"w": "Produkt",
+"a": "das",
+"t": "product"
+},
+{
+"w": "Programm",
+"a": "das",
+"t": "program"
+},
+{
+"w": "Projekt",
+"a": "das",
+"t": "project"
+},
+{
+"w": "Publikum",
+"a": "das",
+"t": "audience"
+},
+{
+"w": "Rad",
+"a": "das",
+"t": "wheel"
+},
+{
+"w": "Rätsel",
+"a": "das",
+"t": "riddle"
+},
+{
+"w": "Recht",
+"a": "das",
+"t": "right"
+},
+{
+"w": "Referat",
+"a": "das",
+"t": "presentation"
+},
+{
+"w": "Reh",
+"a": "das",
+"t": "roe deer"
+},
+{
+"w": "Rezept",
+"a": "das",
+"t": "recipe"
+},
+{
+"w": "Rind",
+"a": "das",
+"t": "cattle"
+},
+{
+"w": "Rindfleisch",
+"a": "das",
+"t": "beef"
+},
+{
+"w": "Risiko",
+"a": "das",
+"t": "risk"
+},
+{
+"w": "Schach",
+"a": "das",
+"t": "chess"
+},
+{
+"w": "Schaufenster",
+"a": "das",
+"t": "shop window"
+},
+{
+"w": "Schicksal",
+"a": "das",
+"t": "fate"
+},
+{
+"w": "Schlafzimmer",
+"a": "das",
+"t": "bedroom"
+},
+{
+"w": "Schnitzel",
+"a": "das",
+"t": "schnitzel"
+},
+{
+"w": "Schweinefleisch",
+"a": "das",
+"t": "pork"
+},
+{
+"w": "Schwert",
+"a": "das",
+"t": "sword"
+},
+{
+"w": "Seil",
+"a": "das",
+"t": "rope"
+},
+{
+"w": "Semester",
+"a": "das",
+"t": "semester"
+},
+{
+"w": "Signal",
+"a": "das",
+"t": "signal"
+},
+{
+"w": "Silber",
+"a": "das",
+"t": "silver"
+},
+{
+"w": "Souvenir",
+"a": "das",
+"t": "souvenir"
+},
+{
+"w": "Spielzeug",
+"a": "das",
+"t": "toy"
+},
+{
+"w": "Sprichwort",
+"a": "das",
+"t": "proverb"
+},
+{
+"w": "Stadion",
+"a": "das",
+"t": "stadium"
+},
+{
+"w": "Stockwerk",
+"a": "das",
+"t": "floor (storey)"
+},
+{
+"w": "Stroh",
+"a": "das",
+"t": "straw"
+},
+{
+"w": "Studio",
+"a": "das",
+"t": "studio"
+},
+{
+"w": "Symbol",
+"a": "das",
+"t": "symbol"
+},
+{
+"w": "System",
+"a": "das",
+"t": "system"
+},
+{
+"w": "Tablett",
+"a": "das",
+"t": "tray"
+},
+{
+"w": "Tal",
+"a": "das",
+"t": "valley"
+},
+{
+"w": "Talent",
+"a": "das",
+"t": "talent"
+},
+{
+"w": "Taschentuch",
+"a": "das",
+"t": "tissue"
+},
+{
+"w": "Tempo",
+"a": "das",
+"t": "speed"
+},
+{
+"w": "Thema",
+"a": "das",
+"t": "topic"
+},
+{
+"w": "Training",
+"a": "das",
+"t": "training"
+},
+{
+"w": "Treffen",
+"a": "das",
+"t": "meeting"
+},
+{
+"w": "Treppenhaus",
+"a": "das",
+"t": "stairwell"
+},
+{
+"w": "Tuch",
+"a": "das",
+"t": "cloth"
+},
+{
+"w": "Turnier",
+"a": "das",
+"t": "tournament"
+},
+{
+"w": "T-Shirt",
+"a": "das",
+"t": "T-shirt"
+},
+{
+"w": "Ufer",
+"a": "das",
+"t": "shore"
+},
+{
+"w": "Unglück",
+"a": "das",
+"t": "misfortune"
+},
+{
+"w": "Universum",
+"a": "das",
+"t": "universe"
+},
+{
+"w": "Unternehmen",
+"a": "das",
+"t": "enterprise"
+},
+{
+"w": "Urteil",
+"a": "das",
+"t": "verdict"
+},
+{
+"w": "Verb",
+"a": "das",
+"t": "verb"
+},
+{
+"w": "Verbot",
+"a": "das",
+"t": "ban"
+},
+{
+"w": "Verhalten",
+"a": "das",
+"t": "behavior"
+},
+{
+"w": "Verhältnis",
+"a": "das",
+"t": "ratio"
+},
+{
+"w": "Vertrauen",
+"a": "das",
+"t": "trust"
+},
+{
+"w": "Video",
+"a": "das",
+"t": "video"
+},
+{
+"w": "Viertel",
+"a": "das",
+"t": "quarter"
+},
+{
+"w": "Visum",
+"a": "das",
+"t": "visa"
+},
+{
+"w": "Volk",
+"a": "das",
+"t": "people (nation)"
+},
+{
+"w": "Vorbild",
+"a": "das",
+"t": "role model"
+},
+{
+"w": "Wachs",
+"a": "das",
+"t": "wax"
+},
+{
+"w": "Waschbecken",
+"a": "das",
+"t": "sink"
+},
+{
+"w": "Werkzeug",
+"a": "das",
+"t": "tool"
+},
+{
+"w": "Wesen",
+"a": "das",
+"t": "being"
+},
+{
+"w": "Wohnzimmer",
+"a": "das",
+"t": "living room"
+},
+{
+"w": "Wunder",
+"a": "das",
+"t": "miracle"
+},
+{
+"w": "Würstchen",
+"a": "das",
+"t": "frankfurter"
+},
+{
+"w": "Zeichen",
+"a": "das",
+"t": "character (sign)"
+},
+{
+"w": "Zeugnis",
+"a": "das",
+"t": "report card"
+},
+{
+"w": "Ziel",
+"a": "das",
+"t": "goal"
+},
+{
+"w": "Zitat",
+"a": "das",
+"t": "quote"
+},
+{
+"w": "Zubehör",
+"a": "das",
+"t": "accessories"
+},
+{
+"w": "Zuhause",
+"a": "das",
+"t": "home"
+},
+{
+"w": "Zertifikat",
+"a": "das",
+"t": "certificate"
+},
+{
+"w": "Zebra",
+"a": "das",
+"t": "zebra"
+},
+{
+"w": "Känguru",
+"a": "das",
+"t": "kangaroo"
+},
+{
+"w": "Insekt",
+"a": "das",
+"t": "insect"
+},
+{
+"w": "Küken",
+"a": "das",
+"t": "chick"
+},
+{
+"w": "Eichhörnchen",
+"a": "das",
+"t": "squirrel"
+},
+{
+"w": "Kinn",
+"a": "das",
+"t": "chin"
+},
+{
+"w": "Gelenk",
+"a": "das",
+"t": "joint"
+},
+{
+"w": "Organ",
+"a": "das",
+"t": "organ"
+},
+{
+"w": "Skelett",
+"a": "das",
+"t": "skeleton"
+},
+{
+"w": "Handgelenk",
+"a": "das",
+"t": "wrist"
+},
+{
+"w": "Müsli",
+"a": "das",
+"t": "muesli"
+},
+{
+"w": "Steak",
+"a": "das",
+"t": "steak"
+},
+{
+"w": "Gewürz",
+"a": "das",
+"t": "spice"
+},
+{
+"w": "Hackfleisch",
+"a": "das",
+"t": "minced meat"
+},
+{
+"w": "Mineralwasser",
+"a": "das",
+"t": "mineral water"
+},
+{
+"w": "Popcorn",
+"a": "das",
+"t": "popcorn"
+},
+{
+"w": "Kinderzimmer",
+"a": "das",
+"t": "children's room"
+},
+{
+"w": "Esszimmer",
+"a": "das",
+"t": "dining room"
+},
+{
+"w": "Möbelstück",
+"a": "das",
+"t": "piece of furniture"
+},
+{
+"w": "Armband",
+"a": "das",
+"t": "bracelet"
+},
+{
+"w": "Nachthemd",
+"a": "das",
+"t": "nightgown"
+},
+{
+"w": "Kaufhaus",
+"a": "das",
+"t": "department store"
+},
+{
+"w": "Einkaufszentrum",
+"a": "das",
+"t": "shopping mall"
+},
+{
+"w": "Reisebüro",
+"a": "das",
+"t": "travel agency"
+},
+{
+"w": "Fitnessstudio",
+"a": "das",
+"t": "gym"
+},
+{
+"w": "Wissen",
+"a": "das",
+"t": "knowledge"
+},
+{
+"w": "Verständnis",
+"a": "das",
+"t": "understanding"
+},
+{
+"w": "Gedächtnis",
+"a": "das",
+"t": "memory (ability)"
+},
+{
+"w": "Geheimnis",
+"a": "das",
+"t": "secret"
+},
+{
+"w": "Lachen",
+"a": "das",
+"t": "laughter"
+},
+{
+"w": "Schweigen",
+"a": "das",
+"t": "silence"
+},
+{
+"w": "Vergnügen",
+"a": "das",
+"t": "pleasure"
+},
+{
+"w": "Wachstum",
+"a": "das",
+"t": "growth"
+},
+{
+"w": "Prozent",
+"a": "das",
+"t": "percent"
+},
+{
+"w": "Dutzend",
+"a": "das",
+"t": "dozen"
+},
+{
+"w": "Drittel",
+"a": "das",
+"t": "third"
+},
+{
+"w": "Instrument",
+"a": "das",
+"t": "instrument"
+},
+{
+"w": "Schlagzeug",
+"a": "das",
+"t": "drums"
+},
+{
+"w": "Cello",
+"a": "das",
+"t": "cello"
+},
+{
+"w": "Kürbis",
+"a": "der",
+"t": "pumpkin"
+}
+]

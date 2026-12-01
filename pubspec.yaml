@@ -1,0 +1,51 @@
+name: derdiedas
+description: "Der Die Das by DeutscheMania – learn German articles by playing."
+publish_to: 'none'
+
+# Ndrysho këtu versionin para çdo publikimi në Play Store:
+# 1.0.0 = versioni që shohin përdoruesit, +1 = numri i build-it (duhet të rritet çdo herë)
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  audioplayers: ^6.1.0
+  share_plus: ^10.1.2
+  url_launcher: ^6.3.1
+  package_info_plus: ^9.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/words.json
+    - assets/sounds/
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#17120F"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  min_sdk_android: 21
+
+# dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#17120F"
+  image: assets/icon/splash.png
+  android_12:
+    color: "#17120F"
+    image: assets/icon/splash.png
+  ios: false
+  web: false
