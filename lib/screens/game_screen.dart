@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 
 import '../models/word.dart';
+import '../services/ads.dart';
 import '../services/app_state.dart';
 import '../services/sound.dart';
 import '../theme.dart';
@@ -44,6 +45,9 @@ class _GameScreenState extends State<GameScreen>
   double _wordLeft = 0, _timeLeft = _timeModeMs;
   Duration _last = Duration.zero;
   bool _paused = false, _over = false, _busy = false;
+
+  /// Oferta "shiko reklamë për të vazhduar" (një herë për lojë, vetëm nëse ka reklamë gati).
+  bool _offer = false, _offerLoading = false, _continued = false;
   int _countdown = 3;
   Timer? _cdTimer;
   Offset _drag = Offset.zero, _flyFrom = Offset.zero, _flyTo = Offset.zero;
@@ -105,7 +109,7 @@ class _GameScreenState extends State<GameScreen>
       _timeLeft -= dt;
       if (_timeLeft <= 0) {
         _timeLeft = 0;
-        _finish();
+        _gameOver();
         return;
       }
     } else {
@@ -183,7 +187,7 @@ class _GameScreenState extends State<GameScreen>
     _busy = true;
     setState(() => _reveal = w);
     if (ends) {
-      _finish();
+      _gameOver();
       return;
     }
     Future.delayed(const Duration(milliseconds: 1000), () {
@@ -196,8 +200,71 @@ class _GameScreenState extends State<GameScreen>
     });
   }
 
+  /// Loja do të mbaronte. Nëse ka reklamë rewarded gati (dhe s'është përdorur
+  /// në këtë lojë), ofro vazhdimin. Përndryshe mbaron si më parë.
+  void _gameOver() {
+    if (_over || _offer) return;
+    final canOffer =
+        !_continued && widget.deck == null && Ads.rewardedReady.value;
+    if (!canOffer) {
+      _finish();
+      return;
+    }
+    if (_ticker.isActive) _ticker.stop();
+    _cdTimer?.cancel();
+    setState(() {
+      _busy = true;
+      _offer = true;
+    });
+  }
+
+  String get _rewardLabel => switch (widget.mode) {
+        GameMode.classic => 'Continue this game',
+        GameMode.lives => '+1 life',
+        GameMode.time => '+15 seconds',
+      };
+
+  Future<void> _watchAd() async {
+    setState(() => _offerLoading = true);
+    final ok = await Ads.showRewarded();
+    if (!mounted) return;
+    if (!ok) {
+      // Reklama u anulua, dështoi ose s'ka internet: loja mbaron normalisht.
+      setState(() {
+        _offer = false;
+        _offerLoading = false;
+      });
+      _finish();
+      return;
+    }
+    setState(() {
+      _offer = false;
+      _offerLoading = false;
+      _continued = true;
+      switch (widget.mode) {
+        case GameMode.classic:
+          break; // gabimi falet
+        case GameMode.lives:
+          _lives = 1;
+        case GameMode.time:
+          _timeLeft += 15000;
+      }
+      _reveal = null;
+      _busy = false;
+      _next();
+    });
+    _startCountdown();
+  }
+
+  void _declineOffer() {
+    if (_offerLoading) return;
+    setState(() => _offer = false);
+    _finish();
+  }
+
   void _finish() {
     if (_over) return;
+    Ads.roundCompleted();
     _over = true;
     if (_ticker.isActive) _ticker.stop();
     _cdTimer?.cancel();
@@ -229,7 +296,7 @@ class _GameScreenState extends State<GameScreen>
   }
 
   void _pause() {
-    if (_over || _paused) return;
+    if (_over || _paused || _offer) return;
     _cdTimer?.cancel();
     if (_ticker.isActive) _ticker.stop();
     setState(() => _paused = true);
@@ -263,7 +330,8 @@ class _GameScreenState extends State<GameScreen>
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) _pause();
+        if (didPop) return;
+        _offer ? _declineOffer() : _pause();
       },
       child: Scaffold(
         body: SafeArea(
@@ -287,6 +355,7 @@ class _GameScreenState extends State<GameScreen>
             ]),
             if (_countdown > 0 && !_paused) _countdownOverlay(),
             if (_paused) _pauseOverlay(cs),
+            if (_offer) _offerOverlay(cs),
           ]),
         ),
       ),
@@ -547,6 +616,51 @@ class _GameScreenState extends State<GameScreen>
                   fontSize: 120,
                   fontWeight: FontWeight.w900,
                   color: Colors.white)),
+        ),
+      ),
+    );
+  }
+
+  Widget _offerOverlay(ColorScheme cs) {
+    return Positioned.fill(
+      child: ColoredBox(
+        color: Colors.black.withAlpha(150),
+        child: Center(
+          child: Container(
+            margin: const EdgeInsets.all(28),
+            padding: const EdgeInsets.fromLTRB(24, 26, 24, 16),
+            decoration: BoxDecoration(
+                color: Theme.of(context).scaffoldBackgroundColor,
+                borderRadius: BorderRadius.circular(26)),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const Icon(Icons.favorite_rounded, size: 56, color: kDie),
+              const SizedBox(height: 6),
+              const Text('Keep going?',
+                  style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+              const SizedBox(height: 6),
+              Text('Score: $_score',
+                  style: TextStyle(color: cs.onSurfaceVariant, fontSize: 17)),
+              const SizedBox(height: 8),
+              Text('Watch a short ad to get $_rewardLabel.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: cs.onSurfaceVariant, fontSize: 15)),
+              const SizedBox(height: 22),
+              FilledButton.icon(
+                onPressed: _offerLoading ? null : _watchAd,
+                icon: _offerLoading
+                    ? const SizedBox(
+                        width: 22,
+                        height: 22,
+                        child: CircularProgressIndicator(strokeWidth: 3))
+                    : const Icon(Icons.smart_display_rounded),
+                label: Text('Watch ad · $_rewardLabel'),
+              ),
+              const SizedBox(height: 6),
+              TextButton(
+                  onPressed: _offerLoading ? null : _declineOffer,
+                  child: const Text('No thanks')),
+            ]),
+          ),
         ),
       ),
     );

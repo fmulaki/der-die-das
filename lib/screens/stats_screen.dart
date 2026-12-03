@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/app_state.dart';
 import '../theme.dart';
+import '../widgets/ad_banner.dart';
 import '../widgets/common.dart';
 import 'game_screen.dart';
 
@@ -12,6 +13,7 @@ class StatsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       appBar: AppBar(title: const Text('Statistics')),
       body: ListenableBuilder(
         listenable: app,

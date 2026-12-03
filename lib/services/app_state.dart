@@ -79,6 +79,18 @@ class AppState extends ChangeNotifier {
   bool get onboarded => _getB('onboarded', false);
   set onboarded(bool v) => _setB('onboarded', v);
 
+  /// Miratimi GDPR për reklama të personalizuara.
+  /// null = ende pa zgjedhur (ose jashtë Europës), true = pranoi, false = refuzoi.
+  bool? get adsConsent => _p.getBool('adsConsent');
+  set adsConsent(bool? v) {
+    if (v == null) {
+      _p.remove('adsConsent');
+    } else {
+      _p.setBool('adsConsent', v);
+    }
+    notifyListeners();
+  }
+
   Difficulty get difficulty =>
       Difficulty.values[(_p.getInt('difficulty') ?? 1).clamp(0, 2)];
   set difficulty(Difficulty d) {

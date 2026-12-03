@@ -15,7 +15,9 @@ Lojë për të mësuar artikujt gjermanë (der, die, das). Aplikacioni është n
 - Linqe për YouTube, Instagram, TikTok, email dhe vlerësim në Play Store
 - Ekrani "Si luhet" në hapjen e parë, politika e privatësisë brenda aplikacionit
 - Ikona dhe splash screen
-- Pa reklama, pa llogari, pa internet: gjithçka ruhet në telefon
+- **Reklama me Unity Ads:** banner poshtë (jo gjatë lojës), interstitial pas çdo 3 lojërash (vetëm kur del nga ekrani i rezultatit), rewarded opsionale (+1 jetë / vazhdo / +15 s)
+- Miratimi GDPR për përdoruesit në Europë (Settings → Privacy choices)
+- Pa llogari; loja punon edhe pa internet (pa reklama)
 
 ## 1. Mjetet (të instaluara tashmë në këtë PC)
 
@@ -72,6 +74,10 @@ Hap `assets/words.json`. Çdo fjalë duket kështu:
 
 `w` = fjala, `a` = artikulli (der/die/das), `t` = kuptimi në anglisht. Pas ndryshimit, kontrollo me `flutter test`.
 
+## Reklamat: test mode dhe production
+
+Gjatë zhvillimit reklamat janë në **test mode** (`kAdsTestMode` te `lib/config.dart`). Për versionin final në Play Store ndërto me reklama reale: Actions → Build Android → Run workflow → **Production ads** = on, ose `flutter build appbundle --release --dart-define=ADS_TEST_MODE=false`. Detajet janë te `store/PLAY-CONSOLE.md`, seksioni 6.
+
 ## Para çdo përditësimi
 
 Rrit versionin te `pubspec.yaml` (p.sh. `version: 1.0.1+2`). Versioni në aplikacion përditësohet vetë.
@@ -86,8 +92,11 @@ lib/
   models/word.dart          fjala
   services/app_state.dart   cilësimet, rekordet, statistikat
   services/sound.dart       tingujt dhe dridhjet
+  services/ads.dart         Unity Ads (banner, interstitial, rewarded)
+  services/consent.dart     miratimi GDPR
   screens/                  ekranet: ballina, loja, rezultati, statistikat, cilësimet, si luhet, privatësia
   widgets/common.dart       pjesë të përbashkëta
+  widgets/ad_banner.dart    banner-i në fund të ekranit
 assets/
   words.json                1000 emrat
   sounds/                   tingujt

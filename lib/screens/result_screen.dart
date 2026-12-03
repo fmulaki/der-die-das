@@ -3,8 +3,10 @@ import 'package:share_plus/share_plus.dart';
 
 import '../config.dart';
 import '../models/word.dart';
+import '../services/ads.dart';
 import '../services/app_state.dart';
 import '../theme.dart';
+import '../widgets/ad_banner.dart';
 import '../widgets/common.dart';
 import 'game_screen.dart';
 
@@ -46,6 +48,7 @@ class ResultScreen extends StatelessWidget {
     final unique = missed.where((w) => seen.add(w.key)).toList();
 
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 28, 20, 28),
@@ -122,9 +125,13 @@ class ResultScreen extends StatelessWidget {
             ],
             const SizedBox(height: 26),
             FilledButton.icon(
-              onPressed: () => Navigator.of(context).pushReplacement(
-                  MaterialPageRoute(
-                      builder: (_) => GameScreen(mode: mode, deck: deck))),
+              onPressed: () async {
+                // Pushim natyral: interstitial pas çdo 3 lojërash (nëse është gati).
+                await Ads.maybeShowInterstitial();
+                if (!context.mounted) return;
+                Navigator.of(context).pushReplacement(MaterialPageRoute(
+                    builder: (_) => GameScreen(mode: mode, deck: deck)));
+              },
               icon: const Icon(Icons.replay_rounded),
               label: const Text('Play again'),
             ),
@@ -139,7 +146,10 @@ class ResultScreen extends StatelessWidget {
               ),
             const SizedBox(height: 6),
             TextButton(
-                onPressed: () => Navigator.of(context).pop(),
+                onPressed: () async {
+                  await Ads.maybeShowInterstitial();
+                  if (context.mounted) Navigator.of(context).pop();
+                },
                 child: const Text('Home')),
           ],
         ),

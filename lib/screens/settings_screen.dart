@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../config.dart';
 import '../services/app_state.dart';
+import '../services/ads.dart';
+import '../services/consent.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import 'how_to_screen.dart';
@@ -142,6 +144,17 @@ class SettingsScreen extends StatelessWidget {
               title: const Text('Privacy policy'),
               onTap: () => go(context, const PrivacyScreen()),
             ),
+            if (Ads.supported)
+              ListTile(
+                leading: const Icon(Icons.manage_accounts_outlined),
+                title: const Text('Privacy choices'),
+                subtitle: Text(switch (app.adsConsent) {
+                  true => 'Personalised ads: allowed',
+                  false => 'Personalised ads: off',
+                  null => 'Choose how ads use your data',
+                }),
+                onTap: () => changeConsent(context),
+              ),
             ListTile(
               leading: const Icon(Icons.delete_outline_rounded, color: kDie),
               title:
@@ -151,6 +164,9 @@ class SettingsScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(Icons.info_outline_rounded),
               title: const Text('Version'),
+              subtitle: kAdsTestMode && Ads.supported
+                  ? const Text('Ads: test mode')
+                  : null,
               trailing: Text(app.version),
             ),
           ],

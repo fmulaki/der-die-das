@@ -6,10 +6,17 @@ name: Build Android
 on:
   push:
   workflow_dispatch:
+    inputs:
+      production_ads:
+        description: 'Production ads (reklama reale, test mode OFF) – vetëm për Play Store Production'
+        type: boolean
+        default: false
 jobs:
   build:
     runs-on: ubuntu-latest
     env:
+      # true = reklama prove (parazgjedhje). false vetëm kur nis me dorë me "Production ads".
+      ADS_TEST_MODE: ${{ github.event.inputs.production_ads == 'true' && 'false' || 'true' }}
       HAS_KEY: ${{ secrets.UPLOAD_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v5
@@ -24,6 +31,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      - run: 'echo "Unity Ads test mode: $ADS_TEST_MODE"'
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
 
@@ -42,8 +50,8 @@ jobs:
           storeFile=$RUNNER_TEMP/upload.jks
           PROPS
 
-      - run: flutter build appbundle --release --obfuscate --split-debug-info=build/debug-info
-      - run: flutter build apk --release
+      - run: flutter build appbundle --release --obfuscate --split-debug-info=build/debug-info --dart-define=ADS_TEST_MODE=$ADS_TEST_MODE
+      - run: flutter build apk --release --dart-define=ADS_TEST_MODE=$ADS_TEST_MODE
       - uses: actions/upload-artifact@v6
         with:
           name: DerDieDas-playstore-aab

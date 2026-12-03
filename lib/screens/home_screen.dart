@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../config.dart';
 import '../services/app_state.dart';
 import '../theme.dart';
+import '../widgets/ad_banner.dart';
 import '../widgets/common.dart';
 import 'game_screen.dart';
 import 'how_to_screen.dart';
@@ -16,6 +17,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
     return Scaffold(
+      bottomNavigationBar: const AdBanner(),
       body: SafeArea(
         child: ListenableBuilder(
           listenable: app,

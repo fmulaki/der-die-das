@@ -5,6 +5,7 @@ import 'config.dart';
 import 'screens/home_screen.dart';
 import 'screens/how_to_screen.dart';
 import 'services/app_state.dart';
+import 'services/consent.dart';
 import 'services/sound.dart';
 import 'theme.dart';
 
@@ -26,6 +27,17 @@ class DerDieDasApp extends StatefulWidget {
 class _DerDieDasAppState extends State<DerDieDasApp> {
   // Vendoset vetëm një herë, që ekrani i parë të mos ndryshojë gjatë përdorimit.
   late final bool _firstRun = !app.onboarded;
+  final _navKey = GlobalKey<NavigatorState>();
+
+  @override
+  void initState() {
+    super.initState();
+    // Pas ekranit të parë: miratimi GDPR (vetëm në Europë), pastaj Unity Ads.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final ctx = _navKey.currentState?.overlay?.context;
+      if (ctx != null) runConsentFlow(ctx);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -33,6 +45,7 @@ class _DerDieDasAppState extends State<DerDieDasApp> {
       listenable: app,
       builder: (context, _) => MaterialApp(
         title: kAppName,
+        navigatorKey: _navKey,
         debugShowCheckedModeBanner: false,
         themeMode: app.themeMode,
         theme: buildTheme(Brightness.light),
