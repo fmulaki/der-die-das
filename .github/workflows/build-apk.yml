@@ -17,6 +17,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          # Ruan libraritë e Gradle mes build-eve (më shpejt, më pak shkarkime nga Maven)
+          cache: gradle
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
