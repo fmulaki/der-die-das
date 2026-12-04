@@ -4,7 +4,7 @@ publish_to: 'none'
 
 # Ndrysho këtu versionin para çdo publikimi në Play Store:
 # 1.0.0 = versioni që shohin përdoruesit, +1 = numri i build-it (duhet të rritet çdo herë)
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ^3.5.0
